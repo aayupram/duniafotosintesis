@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Belajar Fotosintesis 🌱</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #dfeee3, #f8d7e8);
+        overflow-x: hidden;
+        text-align: center;
+        color: #4a6f5c;
+    }
+
+    /* Animasi awan lucu */
+    .cloud {
+        position: absolute;
+        top: 30px;
+        font-size: 40px;
+        animation: moveCloud 20s linear infinite;
+    }
+
+    @keyframes moveCloud {
+        from { left: -100px; }
+        to { left: 110%; }
+    }
+
+    header {
+        padding: 60px 20px 40px;
+    }
+
+    h1 {
+        font-size: 36px;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .subtitle {
+        font-size: 18px;
+        color: #b25f8a;
+        animation: fadeIn 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0.5; }
+        to { opacity: 1; }
+    }
+
+    .card {
+        background: #ffffff;
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 30px;
+        border-radius: 25px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+        color: #5a8f78;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        display: block;
+        margin: 18px auto;
+        padding: 15px 20px;
+        background: #b7d5c4;
+        color: #355f4b;
+        text-decoration: none;
+        border-radius: 40px;
+        font-size: 18px;
+        width: 85%;
+        max-width: 350px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .btn::after {
+        content: "✨";
+        position: absolute;
+        right: 20px;
+        opacity: 0;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #f2b6cf;
+        color: #ffffff;
+        transform: scale(1.05);
+    }
+
+    .btn:hover::after {
+        opacity: 1;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        background: #f3c6da;
+        font-size: 14px;
+        color: #6b3a52;
+    }
+
+    /* Animasi daun */
+    .leaf {
+        position: fixed;
+        top: -50px;
+        font-size: 24px;
+        animation: fall 8s linear infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(-50px) rotate(0deg); }
+        100% { transform: translateY(110vh) rotate(360deg); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Awan -->
+<div class="cloud">☁️</div>
+
+<!-- Daun jatuh -->
+<div class="leaf" style="left:10%; animation-delay:0s;">🍃</div>
+<div class="leaf" style="left:40%; animation-delay:2s;">🍃</div>
+<div class="leaf" style="left:70%; animation-delay:4s;">🍃</div>
+
+<header>
+    <h1>🌱 Ayo Belajar Fotosintesis!</h1>
+    <p class="subtitle">Belajar sambil bermain itu menyenangkan 💕</p>
+</header>
+
+<main>
+    <div class="card">
+        <h2>📘 Pilih Media Belajarmu</h2>
+        <p>Klik tombol di bawah ini ya!</p>
+
+        <!-- GANTI LINK MEDIA -->
+        <a href="https://aayupram.github.io/fotosintesis/siapakahaku" target="_blank" class="btn">
+            🌿 Media 1: Siapakah Aku
+        </a>
+
+        <a href="https://aayupram.github.io/fotosintesis/duniatumbuhan" target="_blank" class="btn">
+            🌸 Media 2: Dunia Tumbuhan
+        </a>
+
+        <a href="https://aayupram.github.io/fotosintesis/sebabakibatfotosintesis" target="_blank" class="btn">
+            🌞 Media 3: Sebab Akibat Fotosintesis
+        </a>
+    </div>
+</main>
+
+<footer>
+    🌼 Media Penelitian IPAS SD – Tema Fotosintesis  
+    <br>Belajar jadi lebih seru dan berwarna bersama Ibu Ayu!
+</footer>
+
+</body>
+</html>
